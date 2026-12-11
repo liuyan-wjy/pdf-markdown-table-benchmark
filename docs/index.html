@@ -4,10 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>PDF Markdown Table &amp; Layout Reference</title>
+  <meta name="description" content="MIT reference notes on common failure modes when converting multi-column PDFs, tables and web pages to GitHub-Flavored Markdown for LLM context." />
+  <link rel="canonical" href="https://liuyan-wjy.github.io/pdf-markdown-table-benchmark/" />
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
     h1, h2 { line-height: 1.25; }
-    table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 20px 0; }
+    table { border-collapse: collapse; width: 100%; min-width: 520px; }
     th, td { border: 1px solid #d0d7de; padding: 8px 12px; text-align: left; }
     th { background: #f6f8fa; }
     a { color: #0969da; }
@@ -15,9 +18,9 @@
 </head>
 <body>
   <h1>PDF Markdown Table &amp; Layout Reference</h1>
-  <p>Open MIT reference notes on reconstructing clean GitHub-Flavored Markdown (GFM) headings, multi-column layouts, and data tables from technical PDFs and web articles without server-side file uploads.</p>
+  <p>Open MIT reference notes on reconstructing clean GitHub-Flavored Markdown (GFM) headings, multi-column layouts, and data tables from technical PDFs and web articles.</p>
   <h2>Key Parsing Challenges &amp; Workflows</h2>
-  <table>
+  <div class="table-wrap"><table>
     <thead>
       <tr><th>Document Pattern</th><th>Common Failure Mode</th><th>Recommended Workflow</th></tr>
     </thead>
@@ -28,7 +31,7 @@
       <tr><td>IDE &amp; agent pipelines</td><td>Manual copy-paste friction</td><td><a href="https://pdf-to-md.app/developers">Developer Docs &amp; Public MCP Server</a></td></tr>
       <tr><td>German documentation</td><td>Encoding / localized UI mismatch</td><td><a href="https://pdf-to-md.app/de/">PDF zu Markdown (DE)</a></td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p>Maintained under the MIT License by Hex.</p>
 </body>
 </html>
