@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PDF Markdown Table &amp; Layout Reference</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
+    h1, h2 { line-height: 1.25; }
+    table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+    th, td { border: 1px solid #d0d7de; padding: 8px 12px; text-align: left; }
+    th { background: #f6f8fa; }
+    a { color: #0969da; }
+  </style>
+</head>
+<body>
+  <h1>PDF Markdown Table &amp; Layout Reference</h1>
+  <p>Open MIT reference notes on reconstructing clean GitHub-Flavored Markdown (GFM) headings, multi-column layouts, and data tables from technical PDFs and web articles without server-side file uploads.</p>
+  <h2>Key Parsing Challenges &amp; Workflows</h2>
+  <table>
+    <thead>
+      <tr><th>Document Pattern</th><th>Common Failure Mode</th><th>Recommended Workflow</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Two-column academic PDFs</td><td>Interleaved lines across columns</td><td><a href="https://pdf-to-md.app/guides/research-paper-pdf-to-markdown">Research Paper PDF to Markdown Guide</a></td></tr>
+      <tr><td>LLM context bundles</td><td>Lost heading depth and flattened tables</td><td><a href="https://pdf-to-md.app/guides/pdf-to-markdown-for-claude-notebooklm">PDF to Markdown for Claude &amp; NotebookLM</a></td></tr>
+      <tr><td>Live HTML documentation</td><td>Nav/footer boilerplate bloat</td><td><a href="https://pdf-to-md.app/url-to-markdown">URL to Markdown Extractor</a></td></tr>
+      <tr><td>IDE &amp; agent pipelines</td><td>Manual copy-paste friction</td><td><a href="https://pdf-to-md.app/developers">Developer Docs &amp; Public MCP Server</a></td></tr>
+      <tr><td>German documentation</td><td>Encoding / localized UI mismatch</td><td><a href="https://pdf-to-md.app/de/">PDF zu Markdown (DE)</a></td></tr>
+    </tbody>
+  </table>
+  <p>Maintained under the MIT License by Hex.</p>
+</body>
+</html>
